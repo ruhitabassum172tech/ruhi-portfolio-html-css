@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Ruhi Tabassum, a 3rd-semester Computer Science and Engineering student at RYMEC Ballari (VTU) and aspiring software developer.">
+  <meta name="author" content="Ruhi Tabassum">
+  <title>Ruhi Tabassum | Computer Science Engineering Student</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <!-- Accessible skip link for keyboard navigation -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       STICKY NAVIGATION BAR (Pure CSS Mobile Drawer)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <!-- EDIT: Brand Logo -->
+      <a href="#home" class="brand-logo" aria-label="Ruhi Tabassum Home">
+        <span class="logo-mark" aria-hidden="true">RT</span>
+        <span class="logo-text">Ruhi Tabassum</span>
+      </a>
+
+      <!-- CSS-only mobile menu toggle (no JavaScript required) -->
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+      >
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </label>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section id="home" class="hero-section" aria-labelledby="hero-heading">
+      <!-- Decorative CSS Shapes -->
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <span class="shape shape-orb-1"></span>
+        <span class="shape shape-orb-2"></span>
+        <span class="shape shape-ring"></span>
+        <span class="shape shape-dots"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            B.E. Computer Science &amp; Engineering • 3rd Semester
+          </p>
+
+          <!-- EDIT: Main Name Heading -->
+          <h1 id="hero-heading" class="hero-title">
+            Hello, I'm <span class="text-gradient">Ruhi Tabassum</span>
+          </h1>
+
+          <!-- EDIT: Professional Headline -->
+          <p class="hero-subtitle">
+            Computer Science Engineering Student | Aspiring Software Developer
+          </p>
+
+          <!-- EDIT: Short Hero Introduction -->
+          <p class="hero-intro">
+            I love creating beautiful digital experiences, exploring new technologies and turning ideas into reality.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-meta" aria-label="Academic Overview">
+            <div class="meta-pill">
+              <span class="meta-label">Institution</span>
+              <span class="meta-value">RYMEC, Ballari</span>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-label">University</span>
+              <span class="meta-value">VTU</span>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Web &amp; Core CS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stylish Circular Profile Image Placeholder / RT Initials Avatar -->
+        <div class="hero-visual">
+          <div class="avatar-showcase">
+            <div class="avatar-orbit" aria-hidden="true"></div>
+            <figure class="avatar-frame">
+              <!-- EDIT: Replace images/rt-avatar.svg with your own photo (e.g. images/profile.jpg) -->
+              <img
+                src="images/rt-avatar.svg"
+                alt="Ruhi Tabassum circular RT initials avatar"
+                class="avatar-img"
+                width="320"
+                height="320"
+              >
+              <figcaption class="sr-only">Ruhi Tabassum RT Initials Avatar</figcaption>
+            </figure>
+            <div class="avatar-chip avatar-chip-top" aria-hidden="true">
+              <span class="chip-icon">&lt;/&gt;</span>
+              <span>Clean Code</span>
+            </div>
+            <div class="avatar-chip avatar-chip-bottom" aria-hidden="true">
+              <span class="chip-dot"></span>
+              <span>3rd Sem CSE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION
+         ========================================================= -->
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Get To Know Me</p>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+          <p class="section-lead">
+            Building a strong foundation in Computer Science while exploring software development and modern web design.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media">
+            <div class="about-card-frame">
+              <!-- EDIT: Replace images/rt-avatar.svg with a personal portrait photo when ready -->
+              <img
+                src="images/rt-avatar.svg"
+                alt="RT monogram avatar representing Ruhi Tabassum"
+                class="about-avatar-img"
+                width="280"
+                height="280"
+              >
+              <div class="about-identity">
+                <h3>Ruhi Tabassum</h3>
+                <p>B.E. Computer Science &amp; Engineering</p>
+                <p class="about-location">Ballari, Karnataka, India</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <!-- EDIT: Professional Introduction -->
+            <p class="about-intro">
+              I am a Computer Science Engineering student passionate about programming, technology and building meaningful digital experiences. I enjoy exploring new technologies, developing my technical skills, solving problems and transforming creative ideas into practical solutions.
+            </p>
+            <p class="about-paragraph">
+              Currently in my third semester at Rao Bahadur Y. Mahabaleshwarappa Engineering College (RYMEC), affiliated with Visvesvaraya Technological University (VTU), I am focused on strengthening my core programming fundamentals while practicing clean, responsive web development.
+            </p>
+
+            <div class="interest-grid">
+              <article class="interest-card">
+                <div class="interest-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 3 4 3m8-6l4 3-4 3m-2-9l-4 12" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>Programming &amp; Technology</h3>
+                  <p>Writing structured, logical code and understanding how software systems work from the ground up.</p>
+                </div>
+              </article>
+
+              <article class="interest-card">
+                <div class="interest-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="4" width="18" height="14" rx="2" />
+                    <path stroke-linecap="round" d="M8 20h8M12 18v2" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>Web Development</h3>
+                  <p>Crafting accessible, user-friendly interfaces with semantic HTML5 and modern CSS3 layouts.</p>
+                </div>
+              </article>
+
+              <article class="interest-card">
+                <div class="interest-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Zm0-3.5v2m0 14v2m9-9h-2M5 12H3" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>Learning New Languages</h3>
+                  <p>Expanding my toolkit across C, Java, and JavaScript while building curiosity for emerging tech.</p>
+                </div>
+              </article>
+
+              <article class="interest-card">
+                <div class="interest-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.5 19h5M10 22h4M12 3a6 6 0 0 0-3.5 10.86c.6.45 1 1.14 1.1 1.89h4.8c.1-.75.5-1.44 1.1-1.89A6 6 0 0 0 12 3Z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>Problem Solving &amp; Growth</h3>
+                  <p>Approaching challenges step by step through continuous learning, practice, and experimentation.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TECHNICAL SKILLS SECTION
+         ========================================================= -->
+    <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Core Foundations</p>
+          <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+          <p class="section-lead">
+            Technologies and programming fundamentals I am currently learning and practicing as a 3rd-semester CSE student.
+          </p>
+        </div>
+
+        <!-- EDIT: Adjust --skill-level (e.g. 70%) and the level label text as your skills grow -->
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">&lt;5&gt;</span>
+              <span class="skill-tag">Web Structure</span>
+            </div>
+            <h3 class="skill-name">HTML5</h3>
+            <p class="skill-desc">Semantic elements, accessible forms, clean document hierarchy, and responsive structure.</p>
+            <div class="skill-progress-meta">
+              <span>Current Level: Comfortable Basics</span>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="HTML5 proficiency" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+              <span class="progress-fill" style="--skill-level: 70%;"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">#</span>
+              <span class="skill-tag">Styling &amp; Layout</span>
+            </div>
+            <h3 class="skill-name">CSS3</h3>
+            <p class="skill-desc">Flexbox, CSS Grid, custom variables, responsive media queries, and subtle transitions.</p>
+            <div class="skill-progress-meta">
+              <span>Current Level: Growing Foundation</span>
+              <span class="skill-percent">65%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="CSS3 proficiency" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+              <span class="progress-fill" style="--skill-level: 65%;"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">C</span>
+              <span class="skill-tag">Core Programming</span>
+            </div>
+            <h3 class="skill-name">C Programming</h3>
+            <p class="skill-desc">Control flow, functions, arrays, pointers, structures, and foundational problem solving.</p>
+            <div class="skill-progress-meta">
+              <span>Current Level: Academic Foundation</span>
+              <span class="skill-percent">60%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="C Programming proficiency" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+              <span class="progress-fill" style="--skill-level: 60%;"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">J</span>
+              <span class="skill-tag">Object-Oriented</span>
+            </div>
+            <h3 class="skill-name">Java</h3>
+            <p class="skill-desc">Learning object-oriented programming concepts, classes, methods, and basic data structures.</p>
+            <div class="skill-progress-meta">
+              <span>Current Level: Developing</span>
+              <span class="skill-percent">50%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Java proficiency" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+              <span class="progress-fill" style="--skill-level: 50%;"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">JS</span>
+              <span class="skill-tag">Web Interactivity</span>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">Exploring core syntax, variables, functions, and fundamental client-side programming logic.</p>
+            <div class="skill-progress-meta">
+              <span>Current Level: Beginner</span>
+              <span class="skill-percent">40%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+              <span class="progress-fill" style="--skill-level: 40%;"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-badge" aria-hidden="true">Git</span>
+              <span class="skill-tag">Version Control</span>
+            </div>
+            <h3 class="skill-name">Git and GitHub</h3>
+            <p class="skill-desc">Initializing repositories, tracking commits, managing branches, and publishing student projects.</p>
+            <div class="skill-progress-meta">
+              <span>Current Level: Beginner-Friendly</span>
+              <span class="skill-percent">55%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Git and GitHub proficiency" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+              <span class="progress-fill" style="--skill-level: 55%;"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MY PROJECTS SECTION
+         ========================================================= -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Academic &amp; Personal Work</p>
+          <h2 id="projects-heading" class="section-title">My Projects</h2>
+          <p class="section-lead">
+            A mix of completed web work, ongoing programming practice, and early-stage academic project concepts.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-thumb">
+              <img
+                src="images/project-portfolio.svg"
+                alt="Illustration of the Personal Portfolio Website layout"
+                width="640"
+                height="380"
+              >
+              <span class="status-badge status-completed">Completed</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">
+                A responsive personal portfolio built using HTML5 and CSS3 to showcase academic background, technical skills and projects.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Responsive Grid</li>
+              </ul>
+              <div class="project-footer">
+                <!-- EDIT: Replace with your actual GitHub repository URL -->
+                <a
+                  href="https://github.com/your-github-username/ruhi-portfolio-html-css"
+                  class="btn-project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.05-.01-1.91-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.35 9.35 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" />
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-thumb">
+              <img
+                src="images/project-student-system.svg"
+                alt="Illustration of the Student Management System concept dashboard"
+                width="640"
+                height="380"
+              >
+              <span class="status-badge status-concept">Project Concept</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Student Management System</h3>
+              <p class="project-desc">
+                An academic project concept focused on organising student information and managing student-related records.
+              </p>
+              <ul class="tech-list" aria-label="Technologies planned">
+                <li>C / Java (Planned)</li>
+                <li>Record Design</li>
+                <li>UI Wireframing</li>
+              </ul>
+              <div class="project-footer">
+                <!-- EDIT: Replace with your actual GitHub repository URL -->
+                <a
+                  href="https://github.com/your-github-username/student-management-system"
+                  class="btn-project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.05-.01-1.91-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.35 9.35 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" />
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-thumb">
+              <img
+                src="images/project-smart-waste.svg"
+                alt="Illustration of the Smart Waste Segregation System IoT concept"
+                width="640"
+                height="380"
+              >
+              <span class="status-badge status-concept">Project Concept</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Smart Waste Segregation System</h3>
+              <p class="project-desc">
+                An innovative IoT-based project concept designed to explore smart waste management and environmental sustainability.
+              </p>
+              <ul class="tech-list" aria-label="Technologies explored">
+                <li>IoT Concept</li>
+                <li>Sensor Logic</li>
+                <li>Sustainability</li>
+              </ul>
+              <div class="project-footer">
+                <!-- EDIT: Replace with your actual GitHub repository URL -->
+                <a
+                  href="https://github.com/your-github-username/smart-waste-segregation-concept"
+                  class="btn-project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.05-.01-1.91-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.35 9.35 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" />
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <div class="project-thumb">
+              <img
+                src="images/project-dsa.svg"
+                alt="Illustration of Programming and Data Structures code and tree diagram"
+                width="640"
+                height="380"
+              >
+              <span class="status-badge status-progress">In Progress</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Programming and Data Structures</h3>
+              <p class="project-desc">
+                A collection of programming exercises and data structures implementations using C and Java.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>C Programming</li>
+                <li>Java</li>
+                <li>Data Structures</li>
+              </ul>
+              <div class="project-footer">
+                <!-- EDIT: Replace with your actual GitHub repository URL -->
+                <a
+                  href="https://github.com/your-github-username/programming-and-data-structures"
+                  class="btn-project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.05-.01-1.91-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.35 9.35 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" />
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION SECTION (Vertical Timeline)
+         ========================================================= -->
+    <section id="education" class="section education-section" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Academic Journey</p>
+          <h2 id="education-heading" class="section-title">Education</h2>
+          <p class="section-lead">
+            My current undergraduate studies and placeholders for previous academic milestones.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Current Education -->
+          <article class="timeline-item timeline-item-current">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <span class="timeline-pill">Current • 3rd Semester</span>
+                <!-- EDIT: Replace placeholder with your academic start and expected graduation year -->
+                <span class="timeline-year">[Start Year] – [Expected Graduation Year]</span>
+              </div>
+              <h3 class="timeline-title">Bachelor of Engineering (B.E.) in Computer Science and Engineering</h3>
+              <p class="timeline-institution">
+                Rao Bahadur Y. Mahabaleshwarappa Engineering College (RYMEC)
+              </p>
+              <dl class="timeline-details">
+                <div>
+                  <dt>University</dt>
+                  <dd>Visvesvaraya Technological University (VTU)</dd>
+                </div>
+                <div>
+                  <dt>Location</dt>
+                  <dd>Ballari, Karnataka, India</dd>
+                </div>
+                <div>
+                  <dt>Current Semester</dt>
+                  <dd>Third Semester</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Previous Education: Pre-University (Editable Placeholder) -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card timeline-card-placeholder">
+              <div class="timeline-header">
+                <span class="timeline-pill timeline-pill-muted">Previous Education • Editable Placeholder</span>
+                <!-- EDIT: Enter your Pre-University academic years -->
+                <span class="timeline-year">[Academic Years: YYYY – YYYY]</span>
+              </div>
+              <!-- EDIT: Enter your Pre-University qualification (e.g., PUC / 12th Grade - Science) -->
+              <h3 class="timeline-title">[Qualification: Pre-University / 12th Grade]</h3>
+              <!-- EDIT: Enter your Pre-University college name -->
+              <p class="timeline-institution">[Pre-University College Name]</p>
+              <p class="placeholder-note">
+                Placeholder entry: update with your pre-university college name, stream/qualification, and academic years in <code>index.html</code>.
+              </p>
+            </div>
+          </article>
+
+          <!-- Previous Education: High School (Editable Placeholder) -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card timeline-card-placeholder">
+              <div class="timeline-header">
+                <span class="timeline-pill timeline-pill-muted">Previous Education • Editable Placeholder</span>
+                <!-- EDIT: Enter your school academic years -->
+                <span class="timeline-year">[Academic Years: YYYY – YYYY]</span>
+              </div>
+              <!-- EDIT: Enter your High School qualification (e.g., SSLC / 10th Grade) -->
+              <h3 class="timeline-title">[Qualification: Secondary School / 10th Grade]</h3>
+              <!-- EDIT: Enter your school name -->
+              <p class="timeline-institution">[School Name]</p>
+              <p class="placeholder-note">
+                Placeholder entry: update with your school name, board/qualification, and completion year in <code>index.html</code>.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CERTIFICATIONS AND ACHIEVEMENTS SECTION
+         ========================================================= -->
+    <section id="certifications" class="section certifications-section" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Growth &amp; Milestones</p>
+          <h2 id="certifications-heading" class="section-title">Certifications &amp; Achievements</h2>
+          <p class="section-lead">
+            Dedicated space for verified technical credentials, workshops, and college milestones.
+          </p>
+        </div>
+
+        <!-- Professional Empty-State Notice -->
+        <div class="empty-state-banner" role="status">
+          <div class="empty-state-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15l-3.5 2 .7-3.9L6.4 10.3l3.9-.6L12 6l1.7 3.7 3.9.6-2.8 2.8.7 3.9L12 15Z" />
+            </svg>
+          </div>
+          <div class="empty-state-copy">
+            <h3>No Certificates or Awards Added Yet</h3>
+            <p>
+              I am currently in my 3rd semester and actively building my foundational skills. The cards below are ready-to-edit placeholders that will be updated as I complete workshops, online courses, and technical events.
+            </p>
+          </div>
+        </div>
+
+        <!-- EDIT: Replace placeholder text in each category card once you earn certificates or achievements -->
+        <div class="cert-grid">
+          <article class="cert-card">
+            <span class="cert-category">Technical Workshops</span>
+            <h3 class="cert-title">[Workshop Title Placeholder]</h3>
+            <p class="cert-meta">Organizer / College • [Month Year]</p>
+            <p class="cert-note">Space reserved for hands-on technical seminars, bootcamps, or department workshops.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-category">Programming Certificates</span>
+            <h3 class="cert-title">[Programming Certificate Placeholder]</h3>
+            <p class="cert-meta">Issuing Platform • [Month Year]</p>
+            <p class="cert-note">Space reserved for C, Java, Python, or Web Development completion certificates.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-category">Coding Competitions</span>
+            <h3 class="cert-title">[Competition / Hackathon Placeholder]</h3>
+            <p class="cert-meta">Event / Host Institution • [Month Year]</p>
+            <p class="cert-note">Space reserved for coding contests, hackathons, and problem-solving challenges.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-category">College Activities</span>
+            <h3 class="cert-title">[College Club / Activity Placeholder]</h3>
+            <p class="cert-meta">RYMEC • [Semester / Year]</p>
+            <p class="cert-note">Space reserved for CSE club participation, technical fests, and student volunteering.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-category">Academic Achievements</span>
+            <h3 class="cert-title">[Academic Milestone Placeholder]</h3>
+            <p class="cert-meta">VTU / RYMEC • [Academic Year]</p>
+            <p class="cert-note">Space reserved for semester honors, merit recognitions, or academic distinctions.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-category">Online Courses</span>
+            <h3 class="cert-title">[Online Course Placeholder]</h3>
+            <p class="cert-meta">Course Provider • [Month Year]</p>
+            <p class="cert-note">Space reserved for verified MOOCs and self-paced computer science coursework.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Let's Connect</p>
+          <h2 id="contact-heading" class="section-title">Contact Me</h2>
+          <p class="section-lead">
+            Open to academic collaborations, learning opportunities, and future internships.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Info Card -->
+          <aside class="contact-info-card">
+            <h3>Get in Touch</h3>
+            <p class="contact-info-text">
+              Feel free to reach out for project discussions, study collaborations, or internship opportunities.
+            </p>
+
+            <ul class="contact-links">
+              <li>
+                <!-- EDIT: Replace with your real email address -->
+                <a href="mailto:ruhi.tabassum@example.com" class="contact-link-item">
+                  <span class="contact-link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m3 7 9 6 9-6" />
+                    </svg>
+                  </span>
+                  <span>
+                    <strong class="contact-link-label">Email</strong>
+                    <span class="contact-link-value">ruhi.tabassum@example.com</span>
+                  </span>
+                </a>
+              </li>
+
+              <li>
+                <!-- EDIT: Replace with your real GitHub profile URL -->
+                <a
+                  href="https://github.com/your-github-username"
+                  class="contact-link-item"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.05-.01-1.91-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.35 9.35 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" />
+                    </svg>
+                  </span>
+                  <span>
+                    <strong class="contact-link-label">GitHub</strong>
+                    <span class="contact-link-value">github.com/your-github-username</span>
+                  </span>
+                </a>
+              </li>
+
+              <li>
+                <!-- EDIT: Replace with your real LinkedIn profile URL -->
+                <a
+                  href="https://www.linkedin.com/in/your-linkedin-profile"
+                  class="contact-link-item"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5A2.02 2.02 0 0 0 3.22 5.52c0 1.11.9 2.01 2.03 2.01s2.03-.9 2.03-2.01A2.02 2.02 0 0 0 5.25 3.5ZM20.44 13.02c0-3.03-1.62-4.44-3.78-4.44-1.74 0-2.52.96-2.96 1.63V8.5H10.33c.04.95 0 11 0 11h3.37v-6.14c0-.33.02-.66.12-.9.26-.66.86-1.34 1.87-1.34 1.32 0 1.85 1.01 1.85 2.49V19.5h3.37l-.47-6.48Z" />
+                    </svg>
+                  </span>
+                  <span>
+                    <strong class="contact-link-label">LinkedIn</strong>
+                    <span class="contact-link-value">linkedin.com/in/your-linkedin-profile</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+
+            <p class="contact-location-note">
+              Based in Ballari, Karnataka, India • RYMEC (VTU)
+            </p>
+          </aside>
+
+          <!-- Visual HTML/CSS Contact Form Card -->
+          <div class="contact-form-card">
+            <div class="form-notice" role="note">
+              <strong>Note:</strong> This is a visual HTML5/CSS3 contact form. To receive actual submissions, connect a backend service or a static form provider (such as Formspree or Web3Forms) to the form's <code>action</code> attribute.
+            </div>
+
+            <!-- EDIT: Add action="https://formspree.io/f/your-id" method="POST" when connecting a form service -->
+            <form class="contact-form" action="#contact" method="get">
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="Enter your email address"
+                  autocomplete="email"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" />
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <span class="logo-mark" aria-hidden="true">RT</span>
+          <span>
+            <strong>Ruhi Tabassum</strong>
+            <small>Computer Science Engineering Student</small>
+          </span>
+        </a>
+      </div>
+
+      <div class="footer-links" aria-label="Social and Contact Links">
+        <!-- EDIT: Update these links with your real profiles -->
+        <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:ruhi.tabassum@example.com">Email</a>
+        <a href="#top" class="back-to-top">Back to Top ↑</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Ruhi Tabassum. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
